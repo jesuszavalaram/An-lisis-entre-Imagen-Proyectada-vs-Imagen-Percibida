@@ -7,7 +7,7 @@ El programa recibe un CSV, limpia los textos, detecta comentarios atípicos, cla
 
 ## Autor
 
-[Zavala Ramírez Jesús Ignacio]
+Zavala Ramírez Jesús Ignacio
 
 ## Requisitos
 
