@@ -120,7 +120,6 @@ precio.py           análisis de precio, valor y costo
 interactivas.py     gráficas con Plotly
 reporte.py          resumen en consola y reporte HTML
 requirements.txt    librerías necesarias
-ejemplo.csv         muestra de datos para probar
 ```
 
 ## Referencias
