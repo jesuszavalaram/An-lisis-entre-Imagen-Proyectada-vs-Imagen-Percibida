@@ -1,9 +1,21 @@
 # REQUIREMENTS
+# Python 3.11 o 3.12 recomendado
+# Instalacion:   python -m pip install -r requirements.txt
+# Despues:       python -m spacy download es_core_news_sm
+#                (y en_core_web_sm si se analiza en ingles)
+# GPU NVIDIA:    instalar antes torch desde https://pytorch.org (CUDA 12.8 para RTX serie 50)
 
-numpy>=1.24
-pandas>=2.0
+numpy
+pandas
+scipy>=1.11
 scikit-learn>=1.3
-matplotlib>=3.7
-plotly>=5.12
-nltk>=3.8
-pysentimiento>=0.7
+matplotlib
+plotly
+torch
+spacy>=3.7
+sentence-transformers
+bertopic
+umap-learn
+hdbscan
+pysentimiento
+lingua-language-detector
