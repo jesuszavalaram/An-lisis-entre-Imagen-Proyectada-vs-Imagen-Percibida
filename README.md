@@ -73,7 +73,7 @@ Cada fila es un comentario. Solo necesita una columna de texto y una de fuente; 
 
 Traté de que el programa aguante bases distintas a la mía: detecta solo si el archivo usa coma o punto y coma, si viene en UTF-8 o en la codificación de Windows, y si los nombres de las columnas o de la DMO vienen escritos un poco diferente (mayúsculas, acentos), los encuentra igual.
 
-En el repositorio está `ejemplo.csv`, una muestra pequeña de mi base para probar rápido.
+En el repositorio está `cdmx_unificado.csv`, la base que usé para la Ciudad de México.
 
 ## Qué genera
 
@@ -120,6 +120,7 @@ precio.py           análisis de precio, valor y costo
 interactivas.py     gráficas con Plotly
 reporte.py          resumen en consola y reporte HTML
 requirements.txt    librerías necesarias
+cdmx_unificado.csv  base usada al realizar el proyecto
 ```
 
 ## Referencias
