@@ -1,6 +1,5 @@
 # Imagen proyectada vs. imagen percibida de un destino turístico
 
-Proyecto final de [nombre de la materia].
 
 Este programa compara lo que comunica la Organización de Marketing de Destino (DMO) de un lugar con lo que opinan los visitantes en internet. En mi caso lo probé con la Ciudad de México, usando textos de la Secretaría de Turismo como imagen proyectada y reseñas de TripAdvisor, publicaciones de Instagram y comentarios de Reddit como imagen percibida.
 
@@ -8,7 +7,7 @@ El programa recibe un CSV, limpia los textos, detecta comentarios atípicos, cla
 
 ## Autor
 
-[Tu nombre]
+[Zavala Ramírez Jesús Ignacio]
 
 ## Requisitos
 
@@ -103,7 +102,7 @@ Al terminar se abre el reporte en el navegador. Todo se guarda en la carpeta `re
 
 ## Limitaciones
 
-- Solo funciona en español o inglés, porque pysentimiento no tiene modelos para otros idiomas.
+- Solo funciona en español.
 - Casi todo Reddit quedó fuera porque los comentarios estaban en inglés, y todavía se cuelan algunos comentarios cortos en inglés que el detector no reconoce.
 - Los textos de la DMO vienen con errores de OCR y sin acentos desde la base original.
 - Con `contamination=auto` salen pocos atípicos en las fuentes de usuarios. Si se quieren más, se puede usar `--contaminacion 0.05`.
